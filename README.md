@@ -1,4 +1,10 @@
-# RDR2 Co-op (story mode)
+# RDR2 Splitscreen (story mode) ` STILL NEEDS WORK TO FINISH `
+
+
+https://github.com/user-attachments/assets/192e8a63-324a-4e9e-9cb5-638a2c2a5f97
+
+
+
 
 Play Red Dead Redemption 2's story mode with up to 3 friends (unofficial mod,
 early access). The host's world, missions and save are shared: ride together,
@@ -8,7 +14,7 @@ Nexus page: https://www.nexusmods.com/reddeadredemption2/mods/11238
 Source (GPL-3.0): this repository, the released version only (the downloads are under Releases).
 
 ## Download
-From [Releases](https://github.com/BigCheeseThe3st/rdr2-coop/releases):
+From [Releases](https://github.com/BigCheeseThe3st/rdr2-coop/releases): > for coop
 One file: `RDR2-Coop-<version>.zip`. Unpack it anywhere (not in the game folder), then:
 - **Windows:** double-click `RDR2CoopSetup.exe` (see README-WINDOWS.txt inside).
 - **Linux (Steam + Proton):** `python3 setup.py`.
