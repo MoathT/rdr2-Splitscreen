@@ -1,7 +1,11 @@
 # RDR2 Splitscreen (story mode) ` STILL NEEDS WORK TO FINISH `
 
 
-https://github.com/user-attachments/assets/192e8a63-324a-4e9e-9cb5-638a2c2a5f97
+
+
+https://github.com/user-attachments/assets/3f40565c-ec6c-4199-839c-7e45dede09b7
+
+
 
 
 
